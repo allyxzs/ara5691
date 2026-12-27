@@ -1,0 +1,33 @@
+{
+ "n": 5691,
+ "name": "Workplace Safety Basics Organizer",
+ "function": "workplace safety basics organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ff70a6",
+ "layout": "road",
+ "port": 56910,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  24.0,
+  2.67,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (workplace safety routines)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 52 a30 30 0 0 1 60 0 M20 52 h80 v10 H20 Z M44 38 v-8 h32 v8\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M44 84 h32 M44 98 h20\" stroke=\"#ff70a6\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
